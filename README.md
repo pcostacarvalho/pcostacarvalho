@@ -28,11 +28,11 @@ Want to know me better? [See my site](https://pcostacarvalho.github.io/portfolio
 - Designed for reproducibility and scalability across hundreds of concurrent jobs
 - `Python` · `pandas` · `scipy` · `matplotlib` · `SLURM`
 
-### Correcting band gaps with ML
+### [Correcting physics simulations with ML](https://correctingaps.streamlit.app/)
 > Making fast simulations as accurate as slow ones, by learning their systematic error
 
-- Computer simulations show a systematic error in key properties such as the band gap, and better accuracy costs much more to compute.
-- Built a model that learns that error by comparing calculated values with experimental ones, on 1500+ entries.
+
+- Built a model that learns the error by comparing calculated values with experimental ones, on 1500+ entries.
 - After correction, the error falls by almost 40% overall, and a corrected cheap calculation has an error only about 1.5× that of a method 1000× more expensive.
 - Full pipeline: merging experimental data with several public databases → cleaning → feature engineering and selection → model comparison (Random Forest, neural network, linear regression)
 - Live app: [correctingaps.streamlit.app](https://correctingaps.streamlit.app/) · Preprint: [arXiv:2611.10889](https://arxiv.org/abs/2611.10889) · Code will be released upon publication
