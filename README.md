@@ -3,7 +3,9 @@
 **Computational Physicist → ML/Data Science for Materials**  
 Postdoctoral Researcher @ Uppsala University · PhD in Physics (USP) · MBA in Data Science (ESALQ/USP)
 
-I build end-to-end pipelines that turn physics simulations into predictive ML models — from raw HPC outputs to published datasets and production-ready tools.
+I build end-to-end pipelines that turn physics simulations into predictive ML models, from raw HPC outputs to published datasets and tools others can run.
+
+Want to know me better? [See my site](https://pcostacarvalho.github.io/portfolio/).
 
 ---
 
@@ -11,28 +13,39 @@ I build end-to-end pipelines that turn physics simulations into predictive ML mo
 
 - **ML for Materials Science** — Graph Neural Networks, Random Forest and Gradient Boosting to predict structural and electronic properties of materials
 - **High-throughput workflows** — automated pipelines for large-scale first-principles simulations on HPC clusters (SLURM, Python, YAML-driven)
-- **Data engineering** — from simulation output → structured dataset → publication. Built and released [TBHubbard](https://doi.org/10.7910/DVN/ZKLRLF), a 10,000+ MOF database published in *Nature Scientific Data*
+- **Scientific datasets** — from simulation output → structured dataset → publication. Co-created [TBHubbard](https://doi.org/10.7910/DVN/ZKLRLF), a 10,000+ MOF database published in *Nature Scientific Data*
 - **Predictive modelling** — correcting systematic DFT errors in formation enthalpies using ML (active research, Uppsala University)
-- **MLOps / production ML** — packaging research models into APIs, dashboards, Docker, CI, and AWS-hosted demos
+- **MLOps / production ML** — a portfolio demo that packages research models into APIs, dashboards, Docker, CI, and AWS-hosted demos
 
 ---
 
 ## 🚀 Featured Projects
 
 ### [EMTOFlow](https://github.com/pcostacarvalho/emtoflow)
-> Python toolkit for automating high-throughput EMTO physics simulations on HPC clusters
+> Python toolkit that automates high-throughput physics simulations with the EMTO code on HPC clusters
 
 - Single YAML config drives input generation, parameter sweeps, SLURM scheduling and results extraction
 - Designed for reproducibility and scalability across hundreds of concurrent jobs
 - `Python` · `pandas` · `scipy` · `matplotlib` · `SLURM`
 
-### [TBHubbard ML Analysis](https://github.com/pcostacarvalho/tbhubbard-ml-analysis)
-> Predicting Hubbard U and V parameters in MOFs using the dataset I built and published
+### Correcting band gaps with ML
+> Making fast simulations as accurate as slow ones, by learning their systematic error
 
-- Benchmarked Linear Regression and Random Forest against DFT reference values on 464,509+ pair-level observations from 242 MOFs
+- Computer simulations show a systematic error in key properties such as the band gap, and better accuracy costs much more to compute.
+- Built a model that learns that error by comparing calculated values with experimental ones, on 1500+ entries.
+- After correction, the error falls by almost 40% overall, and a corrected cheap calculation has an error only about 1.5× that of a method 1000× more expensive.
+- Full pipeline: merging experimental data with several public databases → cleaning → feature engineering and selection → model comparison (Random Forest, neural network, linear regression)
+- Live app: [correctingaps.streamlit.app](https://correctingaps.streamlit.app/) · Preprint: [arXiv:2611.10889](https://arxiv.org/abs/2611.10889) · Code will be released upon publication
+- `scikit-learn` · `PyTorch` · `matminer` · `pandas` · `Streamlit`
+
+### [TBHubbard ML Analysis](https://github.com/pcostacarvalho/tbhubbard-ml-analysis)
+> Predicting physics parameters (Hubbard U and V) for porous materials, using the TBHubbard dataset I co-created
+
+- Benchmarked Linear Regression and Random Forest against simulation reference values on 400,000+ pair-level observations from 242 materials
+- Found a non-linear relationship between the input variables and parameter V
 - Best model for U: **Linear Regression** (R² = 0.970, MAE = 0.181 eV); best model for V: **Random Forest** (R² = 0.782, MAE = 0.026 eV)
 - Full pipeline: EDA → preprocessing (IQR outlier filtering, VIF multicollinearity check, group-aware train/test split) → modelling → evaluation
-- Based on the [TBHubbard dataset](https://doi.org/10.7910/DVN/ZKLRLF) — 785+ downloads since release
+- Based on the [TBHubbard dataset](https://doi.org/10.7910/DVN/ZKLRLF) — 1,000+ downloads since release
 - `scikit-learn` · `statsmodels` · `pandas` · `matplotlib` · `seaborn`
 
 ### [TBHubbard Production](https://github.com/pcostacarvalho/tbhubbard-production)
@@ -50,8 +63,10 @@ I build end-to-end pipelines that turn physics simulations into predictive ML mo
 
 | Year | Work | Journal |
 |------|------|---------|
+| 2026 | [A data-driven approach for systematic correction of electronic bandgaps](https://arxiv.org/abs/2611.10889) | *arXiv preprint* |
+| 2026 | [Computing band gaps of periodic materials via sample-based quantum diagonalization](https://doi.org/10.1038/s41524-026-02059-0) | *npj Computational Materials* |
 | 2025 | [TBHubbard: tight-binding and Hubbard parameters for 10,000+ MOFs](https://www.nature.com/articles/s41597-025-06054-w) | *Nature Scientific Data* |
-| 2025 | [Proximity-induced flipped spin state in Pt/Co/Gd heterolayers](https://www.nature.com/articles/s41467-025-56040-6) | *Nature Communications* |
+| 2025 | [Proximity-induced flipped spin state in Pt/Co/Gd heterolayers](https://doi.org/10.1038/s42005-025-01938-0) | *Communications Physics* |
 | 2023 | [Interface interdiffusion and skyrmionic phases](https://pubs.acs.org/doi/10.1021/acs.nanolett.3c00428) | *Nano Letters* |
 
 ---
@@ -88,8 +103,10 @@ I build end-to-end pipelines that turn physics simulations into predictive ML mo
 
 ## 🏅 Recognition
 
-- 🥇 **Best Physics Phd Thesis in 2025** — awarded by the Physics Institute in the University of São Paulo
-- 🥇 **Bernard Gross Prize** — Best oral presentation, XXI B-MRS Meeting (Brazilian Materials Research Society, 2023)
+- 🥇 **Best Physics PhD Thesis of 2025**, Institute of Physics, University of São Paulo. Awarded for the thesis *"Formation and stability of complex magnetic nanostructures via first-principles and spin dynamics approaches"*. It explains when and why tiny magnetic patterns form and stay stable in ultra-thin metal layers, relevant to future data storage.  
+  [Thesis](https://doi.org/10.11606/t.43.2025.tde-15092025-111618) · [Video](https://lnkd.in/p/dU48kZmp)
+- 🥇 **Bernard Gross Prize**, XXI B-MRS Meeting (Brazilian Materials Research Society, 2023). Best oral presentation in the symposium on magnetism, spintronics and complex magnetic nanostructures, for the talk *"Correlation between interfacial atomic intermixing and the formation of skyrmions"*. The talk explained why computer simulations and lab experiments disagreed, and traced the gap to atoms mixing at layer boundaries. [Award list](https://www.sbpmat.org.br/en/xxi-b-mrs-meeting-student-awards-and-prizes/)
+- 🥇 **Best student poster**, symposium on Magnetic and Superconducting Materials, XVIII B-MRS Meeting (Balneário Camboriú, Brazil), for *"Ab initio study of metallic multilayered systems"*. Undergraduate research supervised by Prof. Helena M. Petrilli. [Award list](https://www.sbpmat.org.br/en/english-xviii-b-mrs-meeting-students-awards-and-prizes/)
 - 🔬 Research internships at **IBM Research Brazil** and **Uppsala University** during PhD
 
 ---
@@ -97,4 +114,7 @@ I build end-to-end pipelines that turn physics simulations into predictive ML mo
 ## 📬 Get in touch
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pamelaccarvalho)
+[![Google Scholar](https://img.shields.io/badge/Google_Scholar-4285F4?style=flat&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=mjmIIeUAAAAJ)
+[![ResearchGate](https://img.shields.io/badge/ResearchGate-00CCBB?style=flat&logo=researchgate&logoColor=white)](https://www.researchgate.net/profile/Pamela-Costa-Carvalho)[![Uppsala University](https://img.shields.io/badge/Uppsala_University-9B0000?style=flat&logoColor=white)](https://www.uu.se/en/contact-and-organisation/staff?query=N22-1258)
+[![Portfolio](https://img.shields.io/badge/Portfolio-1F2F4A?style=flat&logoColor=white)](https://pcostacarvalho.github.io/portfolio/)
 [![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:pamelacosta.res@gmail.com)
