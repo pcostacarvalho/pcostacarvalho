@@ -117,4 +117,3 @@ Want to know me better? [See my site](https://pcostacarvalho.github.io/portfolio
 [![Google Scholar](https://img.shields.io/badge/Google_Scholar-4285F4?style=flat&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=mjmIIeUAAAAJ)
 [![ResearchGate](https://img.shields.io/badge/ResearchGate-00CCBB?style=flat&logo=researchgate&logoColor=white)](https://www.researchgate.net/profile/Pamela-Costa-Carvalho)[![Uppsala University](https://img.shields.io/badge/Uppsala_University-9B0000?style=flat&logoColor=white)](https://www.uu.se/en/contact-and-organisation/staff?query=N22-1258)
 [![Portfolio](https://img.shields.io/badge/Portfolio-1F2F4A?style=flat&logoColor=white)](https://pcostacarvalho.github.io/portfolio/)
-[![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:pamelacosta.res@gmail.com)
