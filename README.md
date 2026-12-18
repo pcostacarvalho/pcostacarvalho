@@ -26,14 +26,15 @@ Want to know me better? [See my site](https://pcostacarvalho.github.io/portfolio
 
 - Single YAML config drives input generation, parameter sweeps, SLURM scheduling and results extraction
 - Designed for reproducibility and scalability across hundreds of concurrent jobs
+- Cut calculation setup time from ~30 minutes to under 1 minute
 - `Python` · `pandas` · `scipy` · `matplotlib` · `SLURM`
 
 ### [Correcting physics simulations with ML](https://correctingaps.streamlit.app/)
 > Making fast simulations as accurate as slow ones, by learning their systematic error
 
 
-- Built a model that learns the error by comparing calculated values with experimental ones, on 1500+ entries.
-- After correction, the error falls by almost 40% overall, and a corrected cheap calculation has an error only about 1.5× that of a method 1000× more expensive.
+- Built a model that learns the error by comparing calculated values with experimental ones, on 1,500+ entries.
+- After correction, the error falls by 38% overall, and a corrected cheap calculation has an error only about 1.5× that of a method 1000× more expensive.
 - Full pipeline: merging experimental data with several public databases → cleaning → feature engineering and selection → model comparison (Random Forest, neural network, linear regression)
 - Live app: [correctingaps.streamlit.app](https://correctingaps.streamlit.app/) · Preprint: [arXiv:2611.10889](https://arxiv.org/abs/2611.10889) · Code will be released upon publication
 - `scikit-learn` · `PyTorch` · `matminer` · `pandas` · `Streamlit`
@@ -41,9 +42,9 @@ Want to know me better? [See my site](https://pcostacarvalho.github.io/portfolio
 ### [TBHubbard ML Analysis](https://github.com/pcostacarvalho/tbhubbard-ml-analysis)
 > Predicting physics parameters (Hubbard U and V) for porous materials, using the TBHubbard dataset I co-created
 
-- Benchmarked Linear Regression and Random Forest against simulation reference values on 400,000+ pair-level observations from 242 materials
+- Benchmarked Linear Regression and Random Forest on 464,509 observations from 242 materials
 - Found a non-linear relationship between the input variables and parameter V
-- Best model for U: **Linear Regression** (R² = 0.970, MAE = 0.181 eV); best model for V: **Random Forest** (R² = 0.782, MAE = 0.026 eV)
+- Reproduces parameters that took **127 CPU-years** to compute in an estimated **8 CPU-seconds**
 - Full pipeline: EDA → preprocessing (IQR outlier filtering, VIF multicollinearity check, group-aware train/test split) → modelling → evaluation
 - Based on the [TBHubbard dataset](https://doi.org/10.7910/DVN/ZKLRLF) — 1,000+ downloads since release
 - `scikit-learn` · `statsmodels` · `pandas` · `matplotlib` · `seaborn`
@@ -53,7 +54,7 @@ Want to know me better? [See my site](https://pcostacarvalho.github.io/portfolio
 
 - Serves U/V Hubbard predictions with **MLflow** model registry (`@champion`), **FastAPI**, and a **Streamlit** dashboard (Explore / Predict live / Prediction log)
 - Containerized with **Docker Compose** and deployed on **AWS EC2**; GitHub Actions CI (train → pytest → image build)
-- Live demo: [dashboard](http://98.92.201.17:8501) · [walkthrough video](https://youtu.be/954mYFDQLuc)
+- Live demo: [dashboard](http://13.220.250.226:8501) · [walkthrough video](https://youtu.be/954mYFDQLuc)
 - Built on top of [TBHubbard ML Analysis](https://github.com/pcostacarvalho/tbhubbard-ml-analysis)
 - `scikit-learn` · `MLflow` · `FastAPI` · `Streamlit` · `Docker` · `AWS EC2` · `pytest` · `GitHub Actions`
 
@@ -105,7 +106,7 @@ Want to know me better? [See my site](https://pcostacarvalho.github.io/portfolio
 
 - 🥇 **Best Physics PhD Thesis of 2025**, Institute of Physics, University of São Paulo. Awarded for the thesis *"Formation and stability of complex magnetic nanostructures via first-principles and spin dynamics approaches"*. It explains when and why tiny magnetic patterns form and stay stable in ultra-thin metal layers, relevant to future data storage.  
   [Thesis](https://doi.org/10.11606/t.43.2025.tde-15092025-111618) · [Video](https://lnkd.in/p/dU48kZmp)
-- 🥇 **Bernard Gross Prize**, XXI B-MRS Meeting (Brazilian Materials Research Society, 2023). Best oral presentation in the symposium on magnetism, spintronics and complex magnetic nanostructures, for the talk *"Correlation between interfacial atomic intermixing and the formation of skyrmions"*. The talk explained why computer simulations and lab experiments disagreed, and traced the gap to atoms mixing at layer boundaries. [Award list](https://www.sbpmat.org.br/en/xxi-b-mrs-meeting-student-awards-and-prizes/)
+- 🥇 **Bernhard Gross Prize**, XXI B-MRS Meeting (Brazilian Materials Research Society, 2023). Best oral presentation in the symposium on magnetism, spintronics and complex magnetic nanostructures, for the talk *"Correlation between interfacial atomic intermixing and the formation of skyrmions"*. The talk explained why computer simulations and lab experiments disagreed, and traced the gap to atoms mixing at layer boundaries. [Award list](https://www.sbpmat.org.br/en/xxi-b-mrs-meeting-student-awards-and-prizes/)
 - 🥇 **Best student poster**, symposium on Magnetic and Superconducting Materials, XVIII B-MRS Meeting (Balneário Camboriú, Brazil), for *"Ab initio study of metallic multilayered systems"*. Undergraduate research supervised by Prof. Helena M. Petrilli. [Award list](https://www.sbpmat.org.br/en/english-xviii-b-mrs-meeting-students-awards-and-prizes/)
 - 🔬 Research internships at **IBM Research Brazil** and **Uppsala University** during PhD
 
@@ -115,5 +116,6 @@ Want to know me better? [See my site](https://pcostacarvalho.github.io/portfolio
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/pamelaccarvalho)
 [![Google Scholar](https://img.shields.io/badge/Google_Scholar-4285F4?style=flat&logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=mjmIIeUAAAAJ)
-[![ResearchGate](https://img.shields.io/badge/ResearchGate-00CCBB?style=flat&logo=researchgate&logoColor=white)](https://www.researchgate.net/profile/Pamela-Costa-Carvalho)[![Uppsala University](https://img.shields.io/badge/Uppsala_University-9B0000?style=flat&logoColor=white)](https://www.uu.se/en/contact-and-organisation/staff?query=N22-1258)
+[![ResearchGate](https://img.shields.io/badge/ResearchGate-00CCBB?style=flat&logo=researchgate&logoColor=white)](https://www.researchgate.net/profile/Pamela-Costa-Carvalho)
+[![Uppsala University](https://img.shields.io/badge/Uppsala_University-9B0000?style=flat&logoColor=white)](https://www.uu.se/en/contact-and-organisation/staff?query=N22-1258)
 [![Portfolio](https://img.shields.io/badge/Portfolio-1F2F4A?style=flat&logoColor=white)](https://pcostacarvalho.github.io/portfolio/)
